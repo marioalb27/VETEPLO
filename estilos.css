@@ -1,0 +1,461 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Roboto', 'Helvetica Neue', Arial, sans-serif;
+    background-color: #f8f9fa;
+    color: #333333;
+}
+
+/* Tipografía genérica adaptativa */
+h1 { font-size: clamp(2rem, 5vw, 3rem); }
+h2 { font-size: clamp(1.6rem, 4vw, 2.2rem); }
+h3 { font-size: 1.3em; }
+p { font-size: 1.05em; line-height: 1.6; }
+ul { list-style: none; }
+
+.color-acento {
+    color: blueviolet;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+
+.btn-link {
+    text-decoration: none;
+}
+
+button,
+.btn-hero {
+    display: inline-block;
+    font-size: 1.1em;
+    font-weight: bold;
+    padding: 12px 30px;
+    border-radius: 5px;
+    border: none;
+    box-shadow: 2px 4px 10px rgba(0,0,0,0.2);
+    color: white;
+    background-color: blueviolet;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+button:hover,
+.btn-hero:hover {
+    background-color: rgb(101, 33, 165);
+    transform: translateY(-2px);
+}
+
+
+header {
+    background-color: rgba(255, 255, 255, 0.98);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
+
+header .container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 15px 20px;
+}
+
+header .logo {
+    font-weight: bold;
+    color: #2c3e50;
+    font-size: 1.5em;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+header nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+}
+
+header a {
+    padding: 6px 12px;
+    text-decoration: none;
+    font-weight: 500;
+    color: #2c3e50;
+    font-size: 0.95rem;
+    transition: color 0.3s;
+}
+
+header a:hover {
+    color: blueviolet;
+}
+
+/* Sección Hero */
+#hero {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    min-height: 75vh;
+    padding: 60px 20px;
+    background-image: linear-gradient(
+        rgba(0,0,0,0.55),
+        rgba(0,0,0,0.55)
+    ), url("media/Gemini_Generated_Image_v04ortv04ortv04o.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+.hero-texto {
+    max-width: 800px;
+}
+
+.hero-texto h1 {
+    margin-bottom: 15px;
+}
+
+.hero-texto p {
+    margin-bottom: 25px;
+    font-size: 1.2em;
+}
+
+/* Sección Quiénes Somos */
+#somos-vete {
+    padding: 60px 0;
+    background-color: #ffffff;
+}
+
+#somos-vete .container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+}
+
+#somos-vete .img-container {
+    width: 100%;
+    max-width: 500px;
+}
+
+#somos-vete .img-container img {
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+    object-fit: cover;
+}
+
+#somos-vete .texto-container {
+    width: 100%;
+}
+
+#somos-vete h2 {
+    margin-bottom: 15px;
+}
+
+/* Sección Servicios */
+#servicios {
+    padding: 60px 0;
+    background-color: #cecece;
+}
+
+.titulo-seccion {
+    text-align: center;
+    margin-bottom: 40px;
+    color: #1e293b;
+}
+
+.services-flex {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.service-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    max-width: 340px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    padding: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    transition: transform 0.3s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+}
+
+.image-wrapper {
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    border-radius: 6px;
+    overflow: hidden;
+    margin-bottom: 15px;
+}
+
+.image-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.service-title {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #1e293b;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+caracteristicas {
+    padding: 80px 20px;
+    background-image: linear-gradient(
+        rgba(0, 0, 0, 0.65), 
+        rgba(0, 0, 0, 0.65)
+    ), url("media/medcli.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+#caracteristicas .container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.caracteristicas-texto h2 {
+    margin-bottom: 25px;
+    color: #ffffff;
+    text-align: center;
+}
+
+#caracteristicas ul {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 100%;
+    max-width: 500px;
+}
+
+#caracteristicas li {
+    font-size: 1.1em;
+    font-weight: 500;
+    background-color: rgba(255, 255, 255, 0.15);
+    padding: 12px 20px;
+    border-radius: 6px;
+    backdrop-filter: blur(5px);
+}
+
+/* Sección Clientes / Pacientes */
+.clientes-section {
+    padding: 60px 20px;
+    background-color: #ffffff;
+}
+
+.clientes-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.clientes-titulo {
+    font-size: 2.2rem;
+    color: #2c3e50;
+    margin-bottom: 8px;
+    font-weight: 700;
+}
+
+.clientes-subtitulo {
+    font-size: 1.1rem;
+    color: #7f8c8d;
+    margin-bottom: 40px;
+}
+
+.clientes-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.cliente-card {
+    background-color: #f8f9fa;
+    border-radius: 12px;
+    padding: 10px;
+    border: 1px solid #eef2f5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 220px;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.cliente-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+.cliente-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* Sección Contactos */
+#contactos {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-color: rgb(30,30,30);
+    color: white;
+    padding: 60px 20px;
+    gap: 15px;
+}
+
+/* Footer */
+footer {
+    background-color: #222222;
+    color: #ffffff;
+    padding: 40px 20px;
+}
+
+footer .columnas {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 30px;
+}
+
+footer .col {
+    flex: 1 1 280px;
+}
+
+footer .col h3 {
+    margin-bottom: 18px;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+/* Redes Sociales Footer */
+footer .contenedoricono {
+    display: flex;
+    gap: 15px;
+}
+
+footer .icono-red {
+    width: 32px;
+    height: 32px;
+    color: #ffffff;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+footer .icono-red:hover {
+    color: blueviolet;
+    transform: translateY(-3px);
+}
+
+/* Datos de Contacto Footer */
+footer .item-contacto {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 12px;
+    font-size: 0.95rem;
+}
+
+footer .icono-contacto {
+    width: 20px;
+    height: 20px;
+    color: blueviolet;
+    flex-shrink: 0;
+}
+
+/* Mapa Responsivo */
+footer .gmap_canvas {
+    width: 100%;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+footer .gmap_canvas iframe {
+    width: 100%;
+    height: 200px;
+    border: none;
+    display: block;
+}
+
+/* =======================================
+   RESPONSIVE (MEDIA QUERIES)
+   ======================================= */
+
+/* Tablet (pantallas medianas en adelante) */
+@media (min-width: 768px) {
+    header .container {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    header .logo {
+        margin-bottom: 0;
+    }
+
+    header a {
+        font-size: 1rem;
+    }
+
+    #somos-vete .container {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    #somos-vete .img-container,
+    #somos-vete .texto-container {
+        width: 48%;
+    }
+
+    .service-card {
+        width: calc(33.333% - 20px); /* 3 columnas */
+    }
+
+    #caracteristicas {
+        background-attachment: fixed; /* Efecto Parallax en escritorio */
+    }
+
+    .caracteristicas-texto h2 {
+        text-align: left;
+    }
+
+    #caracteristicas .container {
+        justify-content: flex-start;
+    }
+
+    .clientes-grid {
+        grid-template-columns: repeat(4, 1fr); /* 4 columnas en escritorio */
+    }
+}
